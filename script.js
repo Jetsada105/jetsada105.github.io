@@ -3,7 +3,7 @@ const translations = {
         htmlLang: 'th',
         topPrint: 'พิมพ์',
         contactLabel: 'ข้อมูลติดต่อ',
-        uniShort: '⌖ มหาวิทยาลัยราชภัฏอุดรธานี',
+        uniShort: 'มหาวิทยาลัยราชภัฏอุดรธานี',
         aboutTitle: 'แนะนำตัว',
         aboutP1: 'นาย เจษฎา สุศากุลจินดา',
         aboutP2: 'นักศึกษาชั้นปีที่ 3<br>คณะวิทยาศาสตร์ สาขาเทคโนโลยีสารสนเทศ',
