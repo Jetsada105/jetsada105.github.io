@@ -7,7 +7,7 @@ const translations = {
         aboutTitle: 'แนะนำตัว',
         aboutP1: 'นาย เจษฎา สุศากุลจินดา',
         aboutP2: 'นักศึกษาชั้นปีที่ 3<br>คณะวิทยาศาสตร์ สาขาเทคโนโลยีสารสนเทศ',
-        aboutP3: 'มีความสนใจด้านเทคโนโลยี<br>การเขียนโปรแกรมพัฒนาเว็บไซต์และปัญญาประดิษฐ์ (AI)',
+        aboutP3: 'มีความสนใจด้านเทคโนโลยี<br>การเขียนโปรแกรมพัฒนาเว็บไซต์',
         langTitle: 'ภาษา',
         langList: 'ไทย - ดีเยี่ยม<br>อังกฤษ - ระดับพื้นฐาน',
         skillsTitle: 'ความสามารถ',
@@ -16,13 +16,11 @@ const translations = {
             'Artificial Intelligence (AI)',
             'Data Science',
             'Web Development',
-            'Machine Learning',
-            'การพัฒนาเทคโนโลยี'
+            'Machine Learning'
         ],
         toolsTitle: 'เครื่องมือ',
         toolsList: [
             'Visual Studio Code',
-            'Google Colab',
             'Figma',
             'GitHub'
         ],
@@ -58,7 +56,7 @@ const translations = {
         aboutTitle: 'About Me',
         aboutP1: 'Mr. Jetsada Susakunjinda',
         aboutP2: '3rd-Year Undergraduate Student<br>Faculty of Science, Information Technology',
-        aboutP3: 'Interested in technology,<br>web development, and Artificial Intelligence (AI)',
+        aboutP3: 'Interested in technology<br>and web development',
         langTitle: 'Languages',
         langList: 'Thai - Fluent / Native<br>English - Basic',
         skillsTitle: 'Skills',
@@ -67,13 +65,11 @@ const translations = {
             'Artificial Intelligence (AI)',
             'Data Science',
             'Web Development',
-            'Machine Learning',
-            'Technology Innovation'
+            'Machine Learning'
         ],
         toolsTitle: 'Tools',
         toolsList: [
             'Visual Studio Code',
-            'Google Colab',
             'Figma',
             'GitHub'
         ],
