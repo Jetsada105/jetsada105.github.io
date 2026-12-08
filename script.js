@@ -3,7 +3,7 @@ const translations = {
         htmlLang: 'th',
         topPrint: 'พิมพ์',
         contactLabel: 'ข้อมูลติดต่อ',
-        uniShort: 'มหาวิทยาลัยราชภัฏอุดรธานี',
+        uniShort: '⌖ มหาวิทยาลัยราชภัฏอุดรธานี',
         aboutTitle: 'แนะนำตัว',
         aboutP1: 'นาย เจษฎา สุศากุลจินดา',
         aboutP2: 'นักศึกษาชั้นปีที่ 3<br>คณะวิทยาศาสตร์ สาขาเทคโนโลยีสารสนเทศ',
@@ -25,8 +25,12 @@ const translations = {
             'GitHub'
         ],
         eduTitle: 'ประวัติการศึกษา',
-        eduLevel: 'ระดับอุดมศึกษา',
-        eduDetail: 'มหาวิทยาลัยราชภัฏอุดรธานี<br>คณะวิทยาศาสตร์<br>สาขาเทคโนโลยีสารสนเทศ<br>นักศึกษาชั้นปีที่ 3',
+        eduPriLevel: 'ระดับชั้นประถมศึกษา',
+        eduPriDetail: 'โรงเรียนอุดรคริสเตียนศึกษา<br>จบมัธยมศึกษาตอนต้น',
+        eduSecLevel: 'ระดับชั้นมัธยมศึกษา',
+        eduSecDetail: 'โรงเรียนมัธยมเทศบาล 6 นครอุดรธานี<br>จบมัธยมศึกษาตอนปลาย',
+        eduUniLevel: 'ระดับอุดมศึกษา',
+        eduUniDetail: 'มหาวิทยาลัยราชภัฏอุดรธานี<br>คณะวิทยาศาสตร์<br>สาขาเทคโนโลยีสารสนเทศ<br>นักศึกษาชั้นปีที่ 3',
         expTitle: 'กิจกรรมและประสบการณ์',
         exp1Title: 'การอบรมด้านปัญญาประดิษฐ์ (AI)',
         exp1Desc: 'เข้าร่วมกิจกรรมอบรมเกี่ยวกับ AI เพื่อเรียนรู้เทคโนโลยีและแนวทางการนำปัญญาประดิษฐ์มาประยุกต์ใช้งาน',
@@ -52,7 +56,7 @@ const translations = {
         htmlLang: 'en',
         topPrint: 'Print',
         contactLabel: 'Contact Information',
-        uniShort: ' Udon Thani Rajabhat University',
+        uniShort: '⌖ Udon Thani Rajabhat University',
         aboutTitle: 'About Me',
         aboutP1: 'Mr. Jetsada Susakunjinda',
         aboutP2: '3rd-Year Undergraduate Student<br>Faculty of Science, Information Technology',
@@ -74,8 +78,12 @@ const translations = {
             'GitHub'
         ],
         eduTitle: 'Education',
-        eduLevel: 'Bachelor Degree',
-        eduDetail: 'Udon Thani Rajabhat University<br>Faculty of Science<br>Information Technology<br>3rd-Year Student',
+        eduPriLevel: 'Primary Education',
+        eduPriDetail: 'Udon Christian School<br>Completed Lower Secondary Education',
+        eduSecLevel: 'Secondary Education',
+        eduSecDetail: 'Tessaban 6 Nakhon Udon Thani School<br>Completed Upper Secondary Education',
+        eduUniLevel: 'Higher Education',
+        eduUniDetail: 'Udon Thani Rajabhat University<br>Faculty of Science<br>Information Technology<br>3rd-Year Student',
         expTitle: 'Activities & Experience',
         exp1Title: 'Artificial Intelligence (AI) Training',
         exp1Desc: 'Participated in AI workshops to explore modern technologies and practical applications of artificial intelligence.',
@@ -143,8 +151,12 @@ function setLanguage(lang) {
     renderList('tools-list', t.toolsList);
 
     setText('edu-title', t.eduTitle);
-    setText('edu-level', t.eduLevel);
-    setHTML('edu-detail', t.eduDetail);
+    setText('edu-pri-level', t.eduPriLevel);
+    setHTML('edu-pri-detail', t.eduPriDetail);
+    setText('edu-sec-level', t.eduSecLevel);
+    setHTML('edu-sec-detail', t.eduSecDetail);
+    setText('edu-uni-level', t.eduUniLevel);
+    setHTML('edu-uni-detail', t.eduUniDetail);
 
     setText('exp-title', t.expTitle);
     setText('exp1-title', t.exp1Title);
