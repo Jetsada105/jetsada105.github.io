@@ -52,7 +52,7 @@ const translations = {
         htmlLang: 'en',
         topPrint: 'Print',
         contactLabel: 'Contact Information',
-        uniShort: '⌖ Udon Thani Rajabhat University',
+        uniShort: ' Udon Thani Rajabhat University',
         aboutTitle: 'About Me',
         aboutP1: 'Mr. Jetsada Susakunjinda',
         aboutP2: '3rd-Year Undergraduate Student<br>Faculty of Science, Information Technology',
