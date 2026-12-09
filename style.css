@@ -1,7 +1,15 @@
+
+/* =========================================
+   RESET & GLOBAL
+========================================= */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -13,7 +21,9 @@ body {
     padding: 20px;
 }
 
-/* TOP LEFT BRAND */
+/* =========================================
+   TOP BRAND
+========================================= */
 .top-brand {
     position: fixed;
     top: 16px;
@@ -32,7 +42,9 @@ body {
     border: 1px solid #d5d5d5;
 }
 
-/* TOP RIGHT ACTION BAR */
+/* =========================================
+   TOP TOOLBAR
+========================================= */
 .top-toolbar {
     position: fixed;
     top: 16px;
@@ -57,10 +69,10 @@ body {
     gap: 2px;
 }
 
-.lang-btn {
+.lang-btn,
+.top-print-btn,
+.back-btn {
     border: none;
-    background: transparent;
-    color: #333;
     font-family: 'Kanit', sans-serif;
     font-size: 12px;
     font-weight: 600;
@@ -70,40 +82,55 @@ body {
     transition: all 0.2s ease;
 }
 
+.lang-btn {
+    background: transparent;
+    color: #333;
+}
+
 .lang-btn.active {
     background: #19364e;
-    color: #ffffff;
+    color: #fff;
 }
 
 .top-print-btn {
-    border: none;
     background: #a34bdb;
-    color: #ffffff;
-    font-family: 'Kanit', sans-serif;
-    font-size: 12px;
-    font-weight: 600;
-    padding: 6px 13px;
+    color: #fff;
     border-radius: 7px;
-    cursor: pointer;
-    transition: background 0.2s ease;
 }
 
 .top-print-btn:hover {
     background: #8734c4;
 }
 
-/* CV PAPER */
+.back-btn {
+    display: inline-block;
+    background: #19364e;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.back-btn:hover {
+    background: #274e6b;
+}
+
+/* =========================================
+   CV PAPER A4
+========================================= */
 .cv {
     width: 210mm;
     min-height: 297mm;
     margin: 36px auto 24px;
-    background: white;
-    box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+    background: #fff;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
 }
 
-/* HEADER */
+/* =========================================
+   HEADER
+========================================= */
 .header {
-    height: 56mm;
+    min-height: 56mm;
     background: #dedede;
     display: flex;
     align-items: center;
@@ -111,16 +138,23 @@ body {
     gap: 15mm;
 }
 
+/* PROFILE IMAGE */
 .profile-img {
     width: 34mm;
     height: 43mm;
     object-fit: cover;
-    border: 3px solid #ffffff;
+    object-position: center;
+    border: 3px solid #fff;
     padding: 2px;
+    display: block;
+    flex-shrink: 0;
+    background: #fff;
 }
 
+/* HEADER INFORMATION */
 .header-info {
     flex: 1;
+    min-width: 0;
 }
 
 .header-info h1 {
@@ -142,6 +176,7 @@ body {
     font-size: 11px;
     line-height: 1.85;
     color: #222;
+    overflow-wrap: anywhere;
 }
 
 .header-contact a {
@@ -149,26 +184,34 @@ body {
     text-decoration: none;
 }
 
-/* MAIN CONTENT */
+/* =========================================
+   MAIN CONTENT
+========================================= */
 .content {
     display: grid;
     grid-template-columns: 38% 62%;
     min-height: 241mm;
 }
 
-/* LEFT SIDEBAR */
+/* SIDEBAR */
 .sidebar {
-    background: #eeeeee;
+    background: #eee;
     padding: 24px 13mm;
 }
 
+/* MAIN */
 .main {
     background: #fff;
     padding: 24px 13mm;
+    min-width: 0;
 }
 
+/* =========================================
+   SECTIONS
+========================================= */
 .section {
     margin-bottom: 20px;
+    break-inside: avoid;
 }
 
 .section h3 {
@@ -194,14 +237,18 @@ body {
     margin-bottom: 4px;
 }
 
-/* DIVIDER */
+/* =========================================
+   DIVIDER
+========================================= */
 .divider {
     border: none;
     border-top: 1px dashed #999;
     margin: 16px 0;
 }
 
-/* SKILLS */
+/* =========================================
+   SKILLS
+========================================= */
 .skill {
     margin-bottom: 10px;
 }
@@ -212,15 +259,20 @@ body {
     margin-bottom: 3px;
 }
 
-/* LANGUAGE */
+/* =========================================
+   LANGUAGE
+========================================= */
 .language {
     font-size: 11.2px;
     line-height: 1.8;
 }
 
-/* EDUCATION AND PROJECT */
+/* =========================================
+   EDUCATION & PROJECTS
+========================================= */
 .item {
     margin-bottom: 11px;
+    break-inside: avoid;
 }
 
 .item h4 {
@@ -235,46 +287,49 @@ body {
 }
 
 .item a {
-    color: #333;
+    color: #19364e;
     text-decoration: none;
 }
 
+.item a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   PRINT SETTINGS A4
+========================================= */
 @page {
     size: A4;
     margin: 0;
 }
 
 @media print {
+
     html,
     body {
         width: 210mm;
-        height: 296mm;
         margin: 0;
         padding: 0;
-        background: white;
-        overflow: hidden;
+        background: #fff;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
     }
 
     .top-brand,
     .top-toolbar {
-        display: none;
+        display: none !important;
     }
 
     .cv {
         width: 210mm;
-        height: 296mm;
-        min-height: 0;
+        min-height: 297mm;
         margin: 0;
         box-shadow: none;
-        overflow: hidden;
-        display: flex;
-        flex-direction: column;
+        overflow: visible;
     }
 
     .header {
-        height: 52mm;
+        min-height: 52mm;
         padding: 12px 13mm;
         gap: 14mm;
     }
@@ -282,6 +337,9 @@ body {
     .profile-img {
         width: 32mm;
         height: 40mm;
+        object-fit: cover;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
     }
 
     .header-info h1 {
@@ -300,7 +358,6 @@ body {
     }
 
     .content {
-        flex: 1;
         min-height: 0;
     }
 
@@ -343,10 +400,18 @@ body {
         font-size: 11.5px;
         margin-bottom: 2px;
     }
+
+    a {
+        color: #222 !important;
+        text-decoration: none !important;
+    }
 }
 
-/* MOBILE & TABLET */
+/* =========================================
+   MOBILE & TABLET
+========================================= */
 @media screen and (max-width: 750px) {
+
     body {
         padding: 5px;
     }
@@ -366,7 +431,8 @@ body {
     }
 
     .lang-btn,
-    .top-print-btn {
+    .top-print-btn,
+    .back-btn {
         font-size: 11px;
         padding: 5px 9px;
     }
@@ -378,7 +444,7 @@ body {
     }
 
     .header {
-        height: auto;
+        min-height: 0;
         padding: 20px;
         gap: 15px;
     }
@@ -396,6 +462,10 @@ body {
         font-size: 12px;
     }
 
+    .header-contact {
+        font-size: 10px;
+    }
+
     .content {
         grid-template-columns: 1fr;
         min-height: auto;
@@ -404,5 +474,54 @@ body {
     .sidebar,
     .main {
         padding: 25px;
+    }
+
+    .section h3 {
+        font-size: 16px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+@media screen and (max-width: 400px) {
+
+    .top-brand {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    .top-toolbar {
+        gap: 3px;
+    }
+
+    .lang-btn,
+    .top-print-btn,
+    .back-btn {
+        font-size: 10px;
+        padding: 5px 7px;
+    }
+
+    .header {
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .profile-img {
+        width: 78px;
+        height: 100px;
+    }
+
+    .header-info h1 {
+        font-size: 19px;
+    }
+
+    .header-info h2 {
+        font-size: 10px;
+    }
+
+    .sidebar,
+    .main {
+        padding: 20px;
     }
 }

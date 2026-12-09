@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -5,77 +6,354 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Resume of Jetsada Susakunjinda">
 <title>Resume | Jetsada Susakunjinda</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Kanit',sans-serif;background:#e9e9e9;color:#222;font-size:12px;line-height:1.65;padding:20px}
-.top-brand{position:fixed;top:16px;left:20px;z-index:1000;font-family:'Oswald',sans-serif;font-size:18px;font-weight:600;letter-spacing:.5px;color:#19364e;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);padding:6px 14px;border-radius:10px;box-shadow:0 4px 16px rgba(0,0,0,.15);border:1px solid #d5d5d5}
-.top-toolbar{position:fixed;top:16px;right:20px;z-index:1000;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);padding:6px;border-radius:10px;box-shadow:0 4px 16px rgba(0,0,0,.15);border:1px solid #d5d5d5}
-.lang-group{display:flex;background:#ececec;border-radius:7px;padding:2px;gap:2px}
-.lang-btn,.top-print-btn,.back-btn{border:0;font-family:'Kanit',sans-serif;font-size:12px;font-weight:600;padding:6px 11px;border-radius:5px;cursor:pointer;transition:all .2s ease}
-.lang-btn{background:transparent;color:#333}.lang-btn.active{background:#19364e;color:#fff}
-.top-print-btn{background:#a34bdb;color:#fff;padding:6px 13px;border-radius:7px}.top-print-btn:hover{background:#8734c4}
-.back-btn{background:#19364e;color:#fff;text-decoration:none;border-radius:7px;padding:7px 12px}
-.cv{width:210mm;min-height:297mm;margin:36px auto 24px;background:#fff;box-shadow:0 3px 15px rgba(0,0,0,.12)}
-.header{min-height:56mm;background:#dedede;display:flex;align-items:center;padding:15px 13mm;gap:15mm}
-.profile-img{width:34mm;height:43mm;object-fit:cover;border:3px solid #fff;padding:2px}
-.profile-placeholder{width:34mm;height:43mm;background:#19364e;color:#fff;display:grid;place-items:center;font:700 30px 'Oswald';border:3px solid white}
-.header-info{flex:1}.header-info h1{font-family:'Oswald',sans-serif;font-size:35px;line-height:1.15;font-weight:700;color:#111;text-transform:uppercase}
-.header-info h2{font-size:15px;font-weight:600;margin-bottom:8px}
-.header-contact{font-size:11px;line-height:1.85;color:#222}.header-contact a{color:#222;text-decoration:none}
-.content{display:grid;grid-template-columns:38% 62%;min-height:241mm}
-.sidebar{background:#eee;padding:24px 13mm}.main{background:#fff;padding:24px 13mm}
-.section{margin-bottom:20px}.section h3{font-size:16px;font-weight:600;color:#111;margin-bottom:8px;text-transform:uppercase}
-.section p{font-size:11.2px;line-height:1.6;text-align:justify}.section ul{padding-left:16px;font-size:11.2px}.section li{margin-bottom:4px}
-.divider{border:0;border-top:1px dashed #999;margin:16px 0}
-.skill{margin-bottom:10px}.skill-name{font-weight:600;font-size:11.2px;margin-bottom:3px}
-.language{font-size:11.2px;line-height:1.8}.item{margin-bottom:11px}
-.item h4{font-size:11.8px;font-weight:600;margin-bottom:2px}.item p{font-size:11.2px;color:#333}.item a{color:#333;text-decoration:none}
-@page{size:A4;margin:0}
-@media print{
- html,body{width:210mm;margin:0;padding:0;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
- .top-brand,.top-toolbar{display:none}
- .cv{width:210mm;min-height:297mm;margin:0;box-shadow:none;overflow:visible}
- .header{min-height:52mm;padding:12px 13mm;gap:14mm}
- .profile-img,.profile-placeholder{width:32mm;height:40mm}
- .header-info h1{font-size:33px;line-height:1.15}.header-info h2{font-size:14.5px;margin-bottom:6px}
- .header-contact{font-size:10.8px;line-height:1.75}
- .content{min-height:0}
- .sidebar,.main{padding:18px 13mm}
- .section{margin-bottom:13px}.section h3{font-size:15.5px;margin-bottom:6px}
- .section p,.section ul,.language,.skill-name,.item p{font-size:10.9px;line-height:1.55}
- .divider{margin:11px 0}.skill{margin-bottom:9px}.item{margin-bottom:8px}.item h4{font-size:11.5px;margin-bottom:2px}
+
+body{
+  font-family:'Kanit',sans-serif;
+  background:#e9e9e9;
+  color:#222;
+  font-size:12px;
+  line-height:1.65;
+  padding:20px;
 }
+
+.top-brand{
+  position:fixed;
+  top:16px;
+  left:20px;
+  z-index:1000;
+  font-family:'Oswald',sans-serif;
+  font-size:18px;
+  font-weight:600;
+  color:#19364e;
+  background:rgba(255,255,255,.94);
+  padding:6px 14px;
+  border-radius:10px;
+  box-shadow:0 4px 16px rgba(0,0,0,.15);
+}
+
+.top-toolbar{
+  position:fixed;
+  top:16px;
+  right:20px;
+  z-index:1000;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  background:rgba(255,255,255,.94);
+  padding:6px;
+  border-radius:10px;
+  box-shadow:0 4px 16px rgba(0,0,0,.15);
+}
+
+.lang-group{
+  display:flex;
+  background:#ececec;
+  border-radius:7px;
+  padding:2px;
+  gap:2px;
+}
+
+.lang-btn,.top-print-btn,.back-btn{
+  border:0;
+  font-family:'Kanit',sans-serif;
+  font-size:12px;
+  font-weight:600;
+  padding:6px 11px;
+  border-radius:5px;
+  cursor:pointer;
+  text-decoration:none;
+}
+
+.lang-btn{background:transparent;color:#333}
+.lang-btn.active{background:#19364e;color:#fff}
+
+.top-print-btn{
+  background:#a34bdb;
+  color:#fff;
+  border-radius:7px;
+}
+
+.back-btn{
+  background:#19364e;
+  color:#fff;
+  border-radius:7px;
+}
+
+/* Resume A4 */
+.cv{
+  width:210mm;
+  min-height:297mm;
+  margin:36px auto 24px;
+  background:#fff;
+  box-shadow:0 3px 15px rgba(0,0,0,.12);
+}
+
+.header{
+  min-height:56mm;
+  background:#dedede;
+  display:flex;
+  align-items:center;
+  padding:15px 13mm;
+  gap:15mm;
+}
+
+/* Profile image */
+.profile-img{
+  width:34mm;
+  height:43mm;
+  object-fit:cover;
+  object-position:center;
+  border:3px solid #fff;
+  padding:2px;
+  display:block;
+  flex-shrink:0;
+}
+
+.header-info{flex:1}
+
+.header-info h1{
+  font-family:'Oswald',sans-serif;
+  font-size:35px;
+  line-height:1.15;
+  font-weight:700;
+  color:#111;
+  text-transform:uppercase;
+}
+
+.header-info h2{
+  font-size:15px;
+  font-weight:600;
+  margin-bottom:8px;
+}
+
+.header-contact{
+  font-size:11px;
+  line-height:1.85;
+  color:#222;
+}
+
+.header-contact a{
+  color:#222;
+  text-decoration:none;
+}
+
+.content{
+  display:grid;
+  grid-template-columns:38% 62%;
+  min-height:241mm;
+}
+
+.sidebar{
+  background:#eee;
+  padding:24px 13mm;
+}
+
+.main{
+  background:#fff;
+  padding:24px 13mm;
+}
+
+.section{margin-bottom:20px}
+
+.section h3{
+  font-size:16px;
+  font-weight:600;
+  color:#111;
+  margin-bottom:8px;
+  text-transform:uppercase;
+}
+
+.section p{
+  font-size:11.2px;
+  line-height:1.6;
+  text-align:justify;
+}
+
+.section ul{
+  padding-left:16px;
+  font-size:11.2px;
+}
+
+.section li{margin-bottom:4px}
+
+.divider{
+  border:0;
+  border-top:1px dashed #999;
+  margin:16px 0;
+}
+
+.language{
+  font-size:11.2px;
+  line-height:1.8;
+}
+
+.item{margin-bottom:11px}
+
+.item h4{
+  font-size:11.8px;
+  font-weight:600;
+  margin-bottom:2px;
+}
+
+.item p{
+  font-size:11.2px;
+  color:#333;
+}
+
+.item a{
+  color:#333;
+  text-decoration:none;
+}
+
+/* Print A4 */
+@page{
+  size:A4;
+  margin:0;
+}
+
+@media print{
+  html,body{
+    width:210mm;
+    margin:0;
+    padding:0;
+    background:#fff;
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
+  }
+
+  .top-brand,.top-toolbar{display:none}
+
+  .cv{
+    width:210mm;
+    min-height:297mm;
+    margin:0;
+    box-shadow:none;
+    overflow:visible;
+  }
+
+  .header{
+    min-height:52mm;
+    padding:12px 13mm;
+    gap:14mm;
+  }
+
+  .profile-img{
+    width:32mm;
+    height:40mm;
+  }
+
+  .header-info h1{font-size:33px}
+  .header-info h2{font-size:14.5px;margin-bottom:6px}
+  .header-contact{font-size:10.8px;line-height:1.75}
+
+  .content{min-height:0}
+
+  .sidebar,.main{padding:18px 13mm}
+
+  .section{margin-bottom:13px}
+  .section h3{font-size:15.5px;margin-bottom:6px}
+
+  .section p,.section ul,.language,.item p{
+    font-size:10.9px;
+    line-height:1.55;
+  }
+
+  .divider{margin:11px 0}
+  .item{margin-bottom:8px}
+  .item h4{font-size:11.5px}
+}
+
+/* Mobile */
 @media screen and (max-width:750px){
- body{padding:5px}.top-brand{top:10px;left:10px;font-size:14px;padding:5px 10px}
- .top-toolbar{top:10px;right:10px;padding:4px;gap:5px}
- .lang-btn,.top-print-btn,.back-btn{font-size:11px;padding:5px 9px}
- .cv{width:100%;min-height:auto;margin:52px 0 16px}
- .header{min-height:0;padding:20px;gap:15px}
- .profile-img,.profile-placeholder{width:95px;height:118px}
- .header-info h1{font-size:23px}.header-info h2{font-size:12px}
- .content{grid-template-columns:1fr;min-height:auto}
- .sidebar,.main{padding:25px}
+
+  body{padding:5px}
+
+  .top-brand{
+    top:10px;
+    left:10px;
+    font-size:14px;
+    padding:5px 10px;
+  }
+
+  .top-toolbar{
+    top:10px;
+    right:10px;
+    padding:4px;
+    gap:5px;
+  }
+
+  .lang-btn,.top-print-btn,.back-btn{
+    font-size:11px;
+    padding:5px 9px;
+  }
+
+  .cv{
+    width:100%;
+    min-height:auto;
+    margin:52px 0 16px;
+  }
+
+  .header{
+    min-height:0;
+    padding:20px;
+    gap:15px;
+  }
+
+  .profile-img{
+    width:95px;
+    height:118px;
+  }
+
+  .header-info h1{font-size:23px}
+  .header-info h2{font-size:12px}
+
+  .content{
+    grid-template-columns:1fr;
+    min-height:auto;
+  }
+
+  .sidebar,.main{padding:25px}
 }
 </style>
 </head>
+
 <body>
+
 <div class="top-brand">RESUME</div>
-<div class="top-toolbar" role="group" aria-label="Language and print controls">
-  <a class="back-btn" href="index.html" data-th="← Portfolio" data-en="← Portfolio">← Portfolio</a>
+
+<div class="top-toolbar">
+  <a class="back-btn" href="index.html">← Portfolio</a>
+
   <div class="lang-group">
     <button type="button" id="btn-th" class="lang-btn active" onclick="setLanguage('th')">ไทย</button>
     <button type="button" id="btn-en" class="lang-btn" onclick="setLanguage('en')">EN</button>
   </div>
-  <button type="button" id="top-print-btn" class="top-print-btn" onclick="window.print()">พิมพ์ / PDF</button>
+
+  <button type="button" id="top-print-btn" class="top-print-btn" onclick="window.print()">
+    พิมพ์ / PDF
+  </button>
 </div>
 
 <div class="cv">
+
 <header class="header">
-  <div class="profile-placeholder" aria-label="Profile initials">JS</div>
+
+  <!-- รูปโปรไฟล์ -->
+  <img
+    src="ttt.jpg"
+    alt="Jetsada Susakunjinda Profile"
+    class="profile-img"
+  >
+
   <div class="header-info">
     <h1>เจษฎา สุสกุลจินดา</h1>
     <h2>JETSADA SUSAKUNJINDA</h2>
+
     <div class="header-contact">
       <div id="contact-label">ข้อมูลติดต่อ</div>
       <div>☎ 097-274-0837</div>
@@ -84,123 +362,352 @@ body{font-family:'Kanit',sans-serif;background:#e9e9e9;color:#222;font-size:12px
       <div id="uni-short">⌖ มหาวิทยาลัยราชภัฏอุดรธานี</div>
     </div>
   </div>
+
 </header>
 
 <div class="content">
+
 <aside class="sidebar">
+
   <section class="section">
     <h3 id="about-title">แนะนำตัว</h3>
     <p id="about-p1">นาย เจษฎา สุสกุลจินดา</p>
     <p id="about-p2">นักศึกษาชั้นปีที่ 3<br>คณะวิทยาศาสตร์ สาขาเทคโนโลยีสารสนเทศ</p>
     <p id="about-p3">มีความสนใจด้านเทคโนโลยี<br>การเขียนโปรแกรมพัฒนาเว็บไซต์</p>
   </section>
+
   <hr class="divider">
+
   <section class="section">
     <h3 id="lang-title">ภาษา</h3>
     <div class="language" id="lang-list">ไทย - ดีเยี่ยม<br>อังกฤษ - ระดับพื้นฐาน</div>
   </section>
+
   <hr class="divider">
+
   <section class="section">
     <h3 id="skills-title">ความสามารถ</h3>
-    <ul><li>Python</li><li>HTML / CSS</li><li>JavaScript</li><li>Java</li><li>Git / VS Code</li></ul>
+    <ul>
+      <li>Python</li>
+      <li>HTML / CSS</li>
+      <li>JavaScript</li>
+      <li>Java</li>
+      <li>Git / VS Code</li>
+    </ul>
   </section>
+
   <hr class="divider">
+
   <section class="section">
     <h3 id="interest-title">ความสนใจ</h3>
-    <ul id="interest-list"><li>Artificial Intelligence (AI)</li><li>Data Science</li><li>Web Development</li><li>Machine Learning</li></ul>
+    <ul id="interest-list">
+      <li>Artificial Intelligence (AI)</li>
+      <li>Data Science</li>
+      <li>Web Development</li>
+      <li>Machine Learning</li>
+    </ul>
   </section>
+
   <hr class="divider">
+
   <section class="section">
     <h3 id="tools-title">เครื่องมือ</h3>
-    <ul id="tools-list"><li>Visual Studio Code</li><li>Figma</li><li>GitHub</li></ul>
+    <ul id="tools-list">
+      <li>Visual Studio Code</li>
+      <li>Figma</li>
+      <li>GitHub</li>
+    </ul>
   </section>
+
 </aside>
 
 <main class="main">
+
   <section class="section">
     <h3 id="edu-title">ประวัติการศึกษา</h3>
-    <div class="item"><h4 id="edu-pri-level">ระดับชั้นประถมศึกษา</h4><p id="edu-pri-detail">โรงเรียนอุดรคริสเตียนศึกษา<br>จบมัธยมศึกษาตอนต้น</p></div>
-    <div class="item"><h4 id="edu-sec-level">ระดับชั้นมัธยมศึกษา</h4><p id="edu-sec-detail">โรงเรียนมัธยมเทศบาล 6 นครอุดรธานี<br>จบมัธยมศึกษาตอนปลาย</p></div>
-    <div class="item"><h4 id="edu-uni-level">ระดับอุดมศึกษา</h4><p id="edu-uni-detail">มหาวิทยาลัยราชภัฏอุดรธานี<br>คณะวิทยาศาสตร์<br>สาขาเทคโนโลยีสารสนเทศ<br>นักศึกษาชั้นปีที่ 3</p></div>
+
+    <div class="item">
+      <h4 id="edu-pri-level">ระดับชั้นประถมศึกษา</h4>
+      <p id="edu-pri-detail">โรงเรียนอุดรคริสเตียนศึกษา<br>จบมัธยมศึกษาตอนต้น</p>
+    </div>
+
+    <div class="item">
+      <h4 id="edu-sec-level">ระดับชั้นมัธยมศึกษา</h4>
+      <p id="edu-sec-detail">โรงเรียนมัธยมเทศบาล 6 นครอุดรธานี<br>จบมัธยมศึกษาตอนปลาย</p>
+    </div>
+
+    <div class="item">
+      <h4 id="edu-uni-level">ระดับอุดมศึกษา</h4>
+      <p id="edu-uni-detail">มหาวิทยาลัยราชภัฏอุดรธานี<br>คณะวิทยาศาสตร์<br>สาขาเทคโนโลยีสารสนเทศ<br>นักศึกษาชั้นปีที่ 3</p>
+    </div>
   </section>
+
   <hr class="divider">
+
   <section class="section">
     <h3 id="exp-title">กิจกรรมและประสบการณ์</h3>
-    <div class="item"><h4 id="exp1-title">การอบรมด้านปัญญาประดิษฐ์ (AI)</h4><p id="exp1-desc">เข้าร่วมกิจกรรมอบรมเกี่ยวกับ AI เพื่อเรียนรู้เทคโนโลยีและแนวทางการนำปัญญาประดิษฐ์มาประยุกต์ใช้งาน</p></div>
-    <div class="item"><h4 id="exp2-title">การอบรม Soft Skills</h4><p id="exp2-desc">พัฒนาทักษะการสื่อสาร การทำงานร่วมกับผู้อื่น และการแก้ไขปัญหาอย่างเป็นระบบ</p></div>
+
+    <div class="item">
+      <h4 id="exp1-title">การอบรมด้านปัญญาประดิษฐ์ (AI)</h4>
+      <p id="exp1-desc">เข้าร่วมกิจกรรมอบรมเกี่ยวกับ AI เพื่อเรียนรู้เทคโนโลยีและแนวทางการนำปัญญาประดิษฐ์มาประยุกต์ใช้งาน</p>
+    </div>
+
+    <div class="item">
+      <h4 id="exp2-title">การอบรม Soft Skills</h4>
+      <p id="exp2-desc">พัฒนาทักษะการสื่อสาร การทำงานร่วมกับผู้อื่น และการแก้ไขปัญหาอย่างเป็นระบบ</p>
+    </div>
   </section>
+
   <hr class="divider">
+
   <section class="section">
     <h3 id="proj-title">ผลงานและโปรเจกต์</h3>
-    <div class="item"><h4 id="proj1-title">1. PERSONAL WEBSITE</h4><p id="proj1-desc">ออกแบบและพัฒนาเว็บไซต์แนะนำตัวเอง โดยใช้ HTML และ CSS เพื่อแสดงข้อมูลส่วนตัว ทักษะ และผลงานด้านเทคโนโลยี</p></div>
-    <div class="item"><h4 id="proj2-title">2. GITHUB PROJECT</h4><p id="proj2-desc">จัดเก็บและเผยแพร่ผลงานด้านการเขียนโปรแกรม ผ่าน GitHub Repository<br><a href="https://github.com/Jetsada105" target="_blank" rel="noopener">github.com/Jetsada105</a></p></div>
+
+    <div class="item">
+      <h4 id="proj1-title">1. PERSONAL WEBSITE</h4>
+      <p id="proj1-desc">ออกแบบและพัฒนาเว็บไซต์แนะนำตัวเอง โดยใช้ HTML และ CSS เพื่อแสดงข้อมูลส่วนตัว ทักษะ และผลงานด้านเทคโนโลยี</p>
+    </div>
+
+    <div class="item">
+      <h4 id="proj2-title">2. GITHUB PROJECT</h4>
+      <p id="proj2-desc">
+        จัดเก็บและเผยแพร่ผลงานด้านการเขียนโปรแกรม ผ่าน GitHub Repository<br>
+        <a href="https://github.com/Jetsada105" target="_blank" rel="noopener">github.com/Jetsada105</a>
+      </p>
+    </div>
   </section>
+
   <hr class="divider">
+
   <section class="section">
     <h3 id="abil-title">ความสามารถและจุดเด่น</h3>
-    <ul id="abil-list"><li>มีความสนใจและพร้อมเรียนรู้เทคโนโลยีใหม่</li><li>สามารถเรียนรู้การเขียนโปรแกรมเบื้องต้น</li><li>มีทักษะการทำงานเป็นทีม</li><li>มีความรับผิดชอบและตั้งใจทำงาน</li><li>สามารถค้นคว้าและแก้ไขปัญหาได้</li></ul>
+    <ul id="abil-list">
+      <li>มีความสนใจและพร้อมเรียนรู้เทคโนโลยีใหม่</li>
+      <li>สามารถเรียนรู้การเขียนโปรแกรมเบื้องต้น</li>
+      <li>มีทักษะการทำงานเป็นทีม</li>
+      <li>มีความรับผิดชอบและตั้งใจทำงาน</li>
+      <li>สามารถค้นคว้าและแก้ไขปัญหาได้</li>
+    </ul>
   </section>
+
   <hr class="divider">
+
   <section class="section">
     <h3 id="career-title">เป้าหมายในอนาคต</h3>
     <p id="career-desc">มุ่งมั่นพัฒนาความรู้และความสามารถด้านเทคโนโลยีสารสนเทศ เพื่อก้าวสู่การเป็น AI Engineer หรือ Data Scientist และนำความรู้ไปสร้างนวัตกรรมที่เป็นประโยชน์ต่อสังคมและธุรกิจ</p>
   </section>
+
 </main>
 </div>
 </div>
 
 <script>
 const translations = {
+
 th:{
-htmlLang:'th',topPrint:'พิมพ์ / PDF',contactLabel:'ข้อมูลติดต่อ',uniShort:'⌖ มหาวิทยาลัยราชภัฏอุดรธานี',
-aboutTitle:'แนะนำตัว',aboutP1:'นาย เจษฎา สุสกุลจินดา',aboutP2:'นักศึกษาชั้นปีที่ 3<br>คณะวิทยาศาสตร์ สาขาเทคโนโลยีสารสนเทศ',aboutP3:'มีความสนใจด้านเทคโนโลยี<br>การเขียนโปรแกรมพัฒนาเว็บไซต์',
-langTitle:'ภาษา',langList:'ไทย - ดีเยี่ยม<br>อังกฤษ - ระดับพื้นฐาน',skillsTitle:'ความสามารถ',
-interestTitle:'ความสนใจ',interestList:['Artificial Intelligence (AI)','Data Science','Web Development','Machine Learning'],
-toolsTitle:'เครื่องมือ',toolsList:['Visual Studio Code','Figma','GitHub'],eduTitle:'ประวัติการศึกษา',
-eduPriLevel:'ระดับชั้นประถมศึกษา',eduPriDetail:'โรงเรียนอุดรคริสเตียนศึกษา<br>จบมัธยมศึกษาตอนต้น',
-eduSecLevel:'ระดับชั้นมัธยมศึกษา',eduSecDetail:'โรงเรียนมัธยมเทศบาล 6 นครอุดรธานี<br>จบมัธยมศึกษาตอนปลาย',
-eduUniLevel:'ระดับอุดมศึกษา',eduUniDetail:'มหาวิทยาลัยราชภัฏอุดรธานี<br>คณะวิทยาศาสตร์<br>สาขาเทคโนโลยีสารสนเทศ<br>นักศึกษาชั้นปีที่ 3',
-expTitle:'กิจกรรมและประสบการณ์',exp1Title:'การอบรมด้านปัญญาประดิษฐ์ (AI)',exp1Desc:'เข้าร่วมกิจกรรมอบรมเกี่ยวกับ AI เพื่อเรียนรู้เทคโนโลยีและแนวทางการนำปัญญาประดิษฐ์มาประยุกต์ใช้งาน',
-exp2Title:'การอบรม Soft Skills',exp2Desc:'พัฒนาทักษะการสื่อสาร การทำงานร่วมกับผู้อื่น และการแก้ไขปัญหาอย่างเป็นระบบ',
-projTitle:'ผลงานและโปรเจกต์',proj1Title:'1. PERSONAL WEBSITE',proj1Desc:'ออกแบบและพัฒนาเว็บไซต์แนะนำตัวเอง โดยใช้ HTML และ CSS เพื่อแสดงข้อมูลส่วนตัว ทักษะ และผลงานด้านเทคโนโลยี',
-proj2Title:'2. GITHUB PROJECT',proj2Desc:'จัดเก็บและเผยแพร่ผลงานด้านการเขียนโปรแกรม ผ่าน GitHub Repository',
-abilTitle:'ความสามารถและจุดเด่น',abilList:['มีความสนใจและพร้อมเรียนรู้เทคโนโลยีใหม่','สามารถเรียนรู้การเขียนโปรแกรมเบื้องต้น','มีทักษะการทำงานเป็นทีม','มีความรับผิดชอบและตั้งใจทำงาน','สามารถค้นคว้าและแก้ไขปัญหาได้'],
-careerTitle:'เป้าหมายในอนาคต',careerDesc:'มุ่งมั่นพัฒนาความรู้และความสามารถ ด้านเทคโนโลยีสารสนเทศ เพื่อก้าวสู่การเป็น AI Engineer หรือ Data Scientist และนำความรู้ไปสร้างนวัตกรรม ที่เป็นประโยชน์ต่อสังคมและธุรกิจ'
+  htmlLang:'th',
+  topPrint:'พิมพ์ / PDF',
+  contactLabel:'ข้อมูลติดต่อ',
+  uniShort:'⌖ มหาวิทยาลัยราชภัฏอุดรธานี',
+
+  aboutTitle:'แนะนำตัว',
+  aboutP1:'นาย เจษฎา สุสกุลจินดา',
+  aboutP2:'นักศึกษาชั้นปีที่ 3<br>คณะวิทยาศาสตร์ สาขาเทคโนโลยีสารสนเทศ',
+  aboutP3:'มีความสนใจด้านเทคโนโลยี<br>การเขียนโปรแกรมพัฒนาเว็บไซต์',
+
+  langTitle:'ภาษา',
+  langList:'ไทย - ดีเยี่ยม<br>อังกฤษ - ระดับพื้นฐาน',
+  skillsTitle:'ความสามารถ',
+
+  interestTitle:'ความสนใจ',
+  interestList:[
+    'Artificial Intelligence (AI)',
+    'Data Science',
+    'Web Development',
+    'Machine Learning'
+  ],
+
+  toolsTitle:'เครื่องมือ',
+  toolsList:['Visual Studio Code','Figma','GitHub'],
+
+  eduTitle:'ประวัติการศึกษา',
+  eduPriLevel:'ระดับชั้นประถมศึกษา',
+  eduPriDetail:'โรงเรียนอุดรคริสเตียนศึกษา<br>จบมัธยมศึกษาตอนต้น',
+  eduSecLevel:'ระดับชั้นมัธยมศึกษา',
+  eduSecDetail:'โรงเรียนมัธยมเทศบาล 6 นครอุดรธานี<br>จบมัธยมศึกษาตอนปลาย',
+  eduUniLevel:'ระดับอุดมศึกษา',
+  eduUniDetail:'มหาวิทยาลัยราชภัฏอุดรธานี<br>คณะวิทยาศาสตร์<br>สาขาเทคโนโลยีสารสนเทศ<br>นักศึกษาชั้นปีที่ 3',
+
+  expTitle:'กิจกรรมและประสบการณ์',
+  exp1Title:'การอบรมด้านปัญญาประดิษฐ์ (AI)',
+  exp1Desc:'เข้าร่วมกิจกรรมอบรมเกี่ยวกับ AI เพื่อเรียนรู้เทคโนโลยีและแนวทางการนำปัญญาประดิษฐ์มาประยุกต์ใช้งาน',
+  exp2Title:'การอบรม Soft Skills',
+  exp2Desc:'พัฒนาทักษะการสื่อสาร การทำงานร่วมกับผู้อื่น และการแก้ไขปัญหาอย่างเป็นระบบ',
+
+  projTitle:'ผลงานและโปรเจกต์',
+  proj1Title:'1. PERSONAL WEBSITE',
+  proj1Desc:'ออกแบบและพัฒนาเว็บไซต์แนะนำตัวเอง โดยใช้ HTML และ CSS เพื่อแสดงข้อมูลส่วนตัว ทักษะ และผลงานด้านเทคโนโลยี',
+  proj2Title:'2. GITHUB PROJECT',
+  proj2Desc:'จัดเก็บและเผยแพร่ผลงานด้านการเขียนโปรแกรม ผ่าน GitHub Repository',
+
+  abilTitle:'ความสามารถและจุดเด่น',
+  abilList:[
+    'มีความสนใจและพร้อมเรียนรู้เทคโนโลยีใหม่',
+    'สามารถเรียนรู้การเขียนโปรแกรมเบื้องต้น',
+    'มีทักษะการทำงานเป็นทีม',
+    'มีความรับผิดชอบและตั้งใจทำงาน',
+    'สามารถค้นคว้าและแก้ไขปัญหาได้'
+  ],
+
+  careerTitle:'เป้าหมายในอนาคต',
+  careerDesc:'มุ่งมั่นพัฒนาความรู้และความสามารถด้านเทคโนโลยีสารสนเทศ เพื่อก้าวสู่การเป็น AI Engineer หรือ Data Scientist และนำความรู้ไปสร้างนวัตกรรมที่เป็นประโยชน์ต่อสังคมและธุรกิจ'
 },
+
 en:{
-htmlLang:'en',topPrint:'Print / PDF',contactLabel:'Contact Information',uniShort:'⌖ Udon Thani Rajabhat University',
-aboutTitle:'About Me',aboutP1:'Mr. Jetsada Susakunjinda',aboutP2:'3rd-Year Undergraduate Student<br>Faculty of Science, Information Technology',aboutP3:'Interested in technology<br>and web development',
-langTitle:'Languages',langList:'Thai - Fluent / Native<br>English - Basic',skillsTitle:'Skills',
-interestTitle:'Interests',interestList:['Artificial Intelligence (AI)','Data Science','Web Development','Machine Learning'],
-toolsTitle:'Tools',toolsList:['Visual Studio Code','Figma','GitHub'],eduTitle:'Education',
-eduPriLevel:'Primary Education',eduPriDetail:'Udon Christian School<br>Completed Lower Secondary Education',
-eduSecLevel:'Secondary Education',eduSecDetail:'Tessaban 6 Nakhon Udon Thani School<br>Completed Upper Secondary Education',
-eduUniLevel:'Higher Education',eduUniDetail:'Udon Thani Rajabhat University<br>Faculty of Science<br>Information Technology<br>3rd-Year Student',
-expTitle:'Activities & Experience',exp1Title:'Artificial Intelligence (AI) Training',exp1Desc:'Participated in AI workshops to explore modern technologies and practical applications of artificial intelligence.',
-exp2Title:'Soft Skills Training',exp2Desc:'Developed communication skills, teamwork, and systematic problem-solving abilities.',
-projTitle:'Projects & Portfolio',proj1Title:'1. PERSONAL WEBSITE',proj1Desc:'Designed and built a personal portfolio website using HTML and CSS to showcase profile details, skills, and tech work.',
-proj2Title:'2. GITHUB PROJECT',proj2Desc:'Stored and published programming work and code repositories on GitHub.',
-abilTitle:'Strengths & Attributes',abilList:['Eager to learn new technologies','Quick to grasp programming fundamentals','Strong teamwork and collaboration','Responsible and dedicated to tasks','Capable of independent research and troubleshooting'],
-careerTitle:'Career Goals',careerDesc:'Committed to growing my knowledge and skills in Information Technology toward becoming an AI Engineer or Data Scientist, building innovative solutions that benefit society and business.'
+  htmlLang:'en',
+  topPrint:'Print / PDF',
+  contactLabel:'Contact Information',
+  uniShort:'⌖ Udon Thani Rajabhat University',
+
+  aboutTitle:'About Me',
+  aboutP1:'Mr. Jetsada Susakunjinda',
+  aboutP2:'3rd-Year Undergraduate Student<br>Faculty of Science, Information Technology',
+  aboutP3:'Interested in technology<br>and web development',
+
+  langTitle:'Languages',
+  langList:'Thai - Fluent / Native<br>English - Basic',
+  skillsTitle:'Skills',
+
+  interestTitle:'Interests',
+  interestList:[
+    'Artificial Intelligence (AI)',
+    'Data Science',
+    'Web Development',
+    'Machine Learning'
+  ],
+
+  toolsTitle:'Tools',
+  toolsList:['Visual Studio Code','Figma','GitHub'],
+
+  eduTitle:'Education',
+  eduPriLevel:'Primary Education',
+  eduPriDetail:'Udon Christian School<br>Completed Lower Secondary Education',
+  eduSecLevel:'Secondary Education',
+  eduSecDetail:'Tessaban 6 Nakhon Udon Thani School<br>Completed Upper Secondary Education',
+  eduUniLevel:'Higher Education',
+  eduUniDetail:'Udon Thani Rajabhat University<br>Faculty of Science<br>Information Technology<br>3rd-Year Student',
+
+  expTitle:'Activities & Experience',
+  exp1Title:'Artificial Intelligence (AI) Training',
+  exp1Desc:'Participated in AI workshops to explore modern technologies and practical applications of artificial intelligence.',
+  exp2Title:'Soft Skills Training',
+  exp2Desc:'Developed communication skills, teamwork, and systematic problem-solving abilities.',
+
+  projTitle:'Projects & Portfolio',
+  proj1Title:'1. PERSONAL WEBSITE',
+  proj1Desc:'Designed and built a personal portfolio website using HTML and CSS to showcase profile details, skills, and tech work.',
+  proj2Title:'2. GITHUB PROJECT',
+  proj2Desc:'Stored and published programming work and code repositories on GitHub.',
+
+  abilTitle:'Strengths & Attributes',
+  abilList:[
+    'Eager to learn new technologies',
+    'Quick to grasp programming fundamentals',
+    'Strong teamwork and collaboration',
+    'Responsible and dedicated to tasks',
+    'Capable of independent research and troubleshooting'
+  ],
+
+  careerTitle:'Career Goals',
+  careerDesc:'Committed to growing my knowledge and skills in Information Technology toward becoming an AI Engineer or Data Scientist, building innovative solutions that benefit society and business.'
 }
+
 };
-function setText(id,value){const el=document.getElementById(id);if(el)el.textContent=value}
-function setHTML(id,value){const el=document.getElementById(id);if(el)el.innerHTML=value}
-function renderList(id,items){const el=document.getElementById(id);if(el)el.innerHTML=items.map(item=>`<li>${item}</li>`).join('')}
-function setLanguage(lang){
-const t=translations[lang]||translations.th;document.documentElement.lang=t.htmlLang;
-document.getElementById('btn-th').classList.toggle('active',lang==='th');
-document.getElementById('btn-en').classList.toggle('active',lang==='en');
-setText('top-print-btn',t.topPrint);setText('contact-label',t.contactLabel);setText('uni-short',t.uniShort);
-setText('about-title',t.aboutTitle);setText('about-p1',t.aboutP1);setHTML('about-p2',t.aboutP2);setHTML('about-p3',t.aboutP3);
-setText('lang-title',t.langTitle);setHTML('lang-list',t.langList);setText('skills-title',t.skillsTitle);
-setText('interest-title',t.interestTitle);renderList('interest-list',t.interestList);setText('tools-title',t.toolsTitle);renderList('tools-list',t.toolsList);
-setText('edu-title',t.eduTitle);setText('edu-pri-level',t.eduPriLevel);setHTML('edu-pri-detail',t.eduPriDetail);
-setText('edu-sec-level',t.eduSecLevel);setHTML('edu-sec-detail',t.eduSecDetail);setText('edu-uni-level',t.eduUniLevel);setHTML('edu-uni-detail',t.eduUniDetail);
-setText('exp-title',t.expTitle);setText('exp1-title',t.exp1Title);setText('exp1-desc',t.exp1Desc);setText('exp2-title',t.exp2Title);setText('exp2-desc',t.exp2Desc);
-setText('proj-title',t.projTitle);setText('proj1-title',t.proj1Title);setText('proj1-desc',t.proj1Desc);setText('proj2-title',t.proj2Title);setText('proj2-desc',t.proj2Desc);
-setText('abil-title',t.abilTitle);renderList('abil-list',t.abilList);setText('career-title',t.careerTitle);setText('career-desc',t.careerDesc);
+
+function setText(id,value){
+  const el=document.getElementById(id);
+  if(el)el.textContent=value;
 }
+
+function setHTML(id,value){
+  const el=document.getElementById(id);
+  if(el)el.innerHTML=value;
+}
+
+function renderList(id,items){
+  const el=document.getElementById(id);
+  if(el){
+    el.innerHTML=items.map(item=>`<li>${item}</li>`).join('');
+  }
+}
+
+function setLanguage(lang){
+
+  const t=translations[lang]||translations.th;
+
+  document.documentElement.lang=t.htmlLang;
+
+  document.getElementById('btn-th').classList.toggle('active',lang==='th');
+  document.getElementById('btn-en').classList.toggle('active',lang==='en');
+
+  setText('top-print-btn',t.topPrint);
+  setText('contact-label',t.contactLabel);
+  setText('uni-short',t.uniShort);
+
+  setText('about-title',t.aboutTitle);
+  setText('about-p1',t.aboutP1);
+  setHTML('about-p2',t.aboutP2);
+  setHTML('about-p3',t.aboutP3);
+
+  setText('lang-title',t.langTitle);
+  setHTML('lang-list',t.langList);
+  setText('skills-title',t.skillsTitle);
+
+  setText('interest-title',t.interestTitle);
+  renderList('interest-list',t.interestList);
+
+  setText('tools-title',t.toolsTitle);
+  renderList('tools-list',t.toolsList);
+
+  setText('edu-title',t.eduTitle);
+  setText('edu-pri-level',t.eduPriLevel);
+  setHTML('edu-pri-detail',t.eduPriDetail);
+
+  setText('edu-sec-level',t.eduSecLevel);
+  setHTML('edu-sec-detail',t.eduSecDetail);
+
+  setText('edu-uni-level',t.eduUniLevel);
+  setHTML('edu-uni-detail',t.eduUniDetail);
+
+  setText('exp-title',t.expTitle);
+  setText('exp1-title',t.exp1Title);
+  setText('exp1-desc',t.exp1Desc);
+  setText('exp2-title',t.exp2Title);
+  setText('exp2-desc',t.exp2Desc);
+
+  setText('proj-title',t.projTitle);
+  setText('proj1-title',t.proj1Title);
+  setText('proj1-desc',t.proj1Desc);
+  setText('proj2-title',t.proj2Title);
+
+  // ใช้ innerHTML เพื่อคงลิงก์ GitHub ไว้
+  setHTML(
+    'proj2-desc',
+    `${t.proj2Desc}<br>
+    <a href="https://github.com/Jetsada105" target="_blank" rel="noopener">
+    github.com/Jetsada105</a>`
+  );
+
+  setText('abil-title',t.abilTitle);
+  renderList('abil-list',t.abilList);
+
+  setText('career-title',t.careerTitle);
+  setText('career-desc',t.careerDesc);
+}
+
+// เริ่มต้นด้วยภาษาไทย
+setLanguage('th');
 </script>
+
 </body>
 </html>
