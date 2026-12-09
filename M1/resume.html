@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -112,6 +111,7 @@ body{
   padding:2px;
   display:block;
   flex-shrink:0;
+  background:#fff;
 }
 
 .header-info{flex:1}
@@ -343,11 +343,12 @@ body{
 
 <header class="header">
 
-  <!-- รูปโปรไฟล์ -->
+  <!-- รูปโปรไฟล์: หากใช้ไฟล์อื่นหรืออยู่ในโฟลเดอร์ย่อย ให้แก้ค่า src ได้เลย -->
   <img
     src="ttt.jpg"
     alt="Jetsada Susakunjinda Profile"
     class="profile-img"
+    onerror="if (!this.dataset.triedPng && /\.jpe?g$/i.test(this.src)) { this.dataset.triedPng = '1'; this.src = this.src.replace(/\.jpe?g$/i, '.png'); } else { this.style.display = 'none'; }"
   >
 
   <div class="header-info">
@@ -690,7 +691,6 @@ function setLanguage(lang){
   setText('proj1-desc',t.proj1Desc);
   setText('proj2-title',t.proj2Title);
 
-  // ใช้ innerHTML เพื่อคงลิงก์ GitHub ไว้
   setHTML(
     'proj2-desc',
     `${t.proj2Desc}<br>
@@ -705,9 +705,11 @@ function setLanguage(lang){
   setText('career-desc',t.careerDesc);
 }
 
-// เริ่มต้นด้วยภาษาไทย
 setLanguage('th');
 </script>
 
 </body>
 </html>
+```[cite: 2]
+
+หากรูปโปรไฟล์จริงตั้งชื่อต่างจาก `ttt.jpg` หรือ `ttt.png` ให้เปลี่ยนค่า `src="ttt.jpg"` ให้ตรงกับชื่อไฟล์จริงในโฟลเดอร์ได้เลยครับ[cite: 2]
