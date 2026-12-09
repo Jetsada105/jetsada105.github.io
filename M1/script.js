@@ -1,11 +1,11 @@
 const translations = {
     th: {
         htmlLang: 'th',
-        topPrint: 'พิมพ์',
+        topPrint: 'พิมพ์ / PDF',
         contactLabel: 'ข้อมูลติดต่อ',
         uniShort: '⌖ มหาวิทยาลัยราชภัฏอุดรธานี',
         aboutTitle: 'แนะนำตัว',
-        aboutP1: 'นาย เจษฎา สุศากุลจินดา',
+        aboutP1: 'นาย เจษฎา สุสกุลจินดา',
         aboutP2: 'นักศึกษาชั้นปีที่ 3<br>คณะวิทยาศาสตร์ สาขาเทคโนโลยีสารสนเทศ',
         aboutP3: 'มีความสนใจด้านเทคโนโลยี<br>การเขียนโปรแกรมพัฒนาเว็บไซต์',
         langTitle: 'ภาษา',
@@ -54,7 +54,7 @@ const translations = {
     },
     en: {
         htmlLang: 'en',
-        topPrint: 'Print',
+        topPrint: 'Print / PDF',
         contactLabel: 'Contact Information',
         uniShort: '⌖ Udon Thani Rajabhat University',
         aboutTitle: 'About Me',
@@ -124,6 +124,7 @@ function renderList(elementId, items) {
 }
 
 function setLanguage(lang) {
+    try { localStorage.setItem('lang', lang); } catch (e) {}
     const t = translations[lang] || translations.th;
     document.documentElement.lang = t.htmlLang;
 
@@ -168,7 +169,7 @@ function setLanguage(lang) {
     setText('proj1-title', t.proj1Title);
     setText('proj1-desc', t.proj1Desc);
     setText('proj2-title', t.proj2Title);
-    setText('proj2-desc', t.proj2Desc);
+    setHTML('proj2-desc', `${t.proj2Desc}<br><a href="https://github.com/Jetsada105" target="_blank" rel="noopener">github.com/Jetsada105</a>`);
 
     setText('abil-title', t.abilTitle);
     renderList('abil-list', t.abilList);
@@ -176,3 +177,9 @@ function setLanguage(lang) {
     setText('career-title', t.careerTitle);
     setText('career-desc', t.careerDesc);
 }
+
+document.addEventListener('DOMContentLoaded', () => {
+    let saved = 'th';
+    try { saved = localStorage.getItem('lang') || 'th'; } catch (e) {}
+    setLanguage(saved);
+});
